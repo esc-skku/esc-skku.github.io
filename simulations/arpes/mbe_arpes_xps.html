@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MBE 성장에서 ARPES·XPS 측정까지 — ESC LAB · SKKU</title>
+<meta name="description" content="산화물 박막을 MBE로 한 층씩 쌓고, 빛을 쪼여 나온 전자를 반구형 분석기로 받아 ARPES 밴드와 XPS 스펙트럼을 얻는 과정을 직접 조작해 보는 시뮬레이션.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#101211;--text:#e8ece9;--text-secondary:#a8b0aa;--text-muted:#6f7772;--border:#2c302d;--border-strong:#3a403c;--accent:#a6e05a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'IBM Plex Sans KR',system-ui,sans-serif;font-size:15px;line-height:1.6}
+.wrap{max-width:1180px;margin:0 auto;padding:22px 20px 40px}
+nav.crumb{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--text-muted);margin-bottom:12px}
+nav.crumb a{color:var(--text-secondary);text-decoration:none}
+nav.crumb a:hover{color:var(--accent)}
+nav.crumb span{margin:0 7px;color:var(--border-strong)}
+h1{font-family:'Space Grotesk','IBM Plex Sans KR',sans-serif;font-size:24px;font-weight:700;margin:0 0 6px}
+.lede{color:var(--text-secondary);margin:0 0 16px;max-width:78ch;font-size:14px}
+/* fit rule: keep the canvas and its first button row inside one desktop screen */
+esc-hero-scene{display:block;margin:0 auto;max-width:max(560px,min(1140px,calc((100vh - 330px) * 1.83 + 50px)))}
+footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--border);font-size:12px;color:var(--text-muted)}
+@media (max-width:600px){.wrap{padding:16px 12px 28px}esc-hero-scene{max-width:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="crumb"><a href="../">시뮬레이션</a><span>/</span><a href="../research/">연구용</a><span>/</span>MBE 성장에서 ARPES·XPS 측정까지</nav>
+<h1>MBE 성장에서 ARPES·XPS 측정까지</h1>
+<p class="lede">박막을 한 층씩 쌓고, He 램프나 X선을 쪼이고, 튀어나온 전자를 반구형 분석기로 받아 봅니다. 층이 늘면 양자우물 밴드가 늘고, XPS에서는 Ru 피크가 커지며 Ti 피크가 줄어듭니다.</p>
+<esc-hero-scene></esc-hero-scene>
+<footer>Electronic Structure Control Lab · Dept. of Physics, Sungkyunkwan University</footer>
+</div>
+<script src="../../assets/hero-scene.js?v=4"></script>
+</body>
+</html>

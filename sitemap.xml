@@ -12,6 +12,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://bsohn.net/simulations/arpes/mbe_arpes_xps.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://bsohn.net/simulations/arpes/surface_state_kz.html</loc>
     <lastmod>2026-07-25</lastmod>
     <priority>0.6</priority>
